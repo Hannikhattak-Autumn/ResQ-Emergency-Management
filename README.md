@@ -48,10 +48,13 @@ ResQ/
 └── README.md    # Project documentation
 ```
 
-## Author
+## Team Members
 
-- **Name:** Hania Khalid
-- **Registration Number:** 260201077
+| Name | Registration Number |
+| --- | --- |
+| Hania Khalid | `260201077` |
+| Fatima Faheem | `260201070` |
+| Imama Mazhar | `260201047` |
 
 ## Notes
 
