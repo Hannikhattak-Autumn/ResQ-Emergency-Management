@@ -48,6 +48,11 @@ ResQ/
 └── README.md    # Project documentation
 ```
 
+## Author
+
+- **Name:** Hania Khalid
+- **Registration Number:** 260201077
+
 ## Notes
 
 This prototype uses preloaded sample data in memory to demonstrate end-to-end emergency dispatch workflows.

@@ -1,5 +1,6 @@
 // ============================================================
 //  ResQ - Emergency & Ambulance Management System (Qt Widgets)
+//  Author: Hania Khalid (Reg. No: 260201077)
 //  Screens: Splash, Login, Dashboard, New Emergency, Dispatch,
 //           Active Incidents, Ambulance Fleet, Hospitals & Beds
 //  Demo PIN for login: 1234
